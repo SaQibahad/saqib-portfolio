@@ -8,10 +8,10 @@ function Contact() {
       <div className="space-y-2 text-xl text-neutral-200">
         <p>
           <a
-            href="mailto:burhanweb11@gmail.com"
+            href="abijr614@gmail.com"
             className="text-cyan-400 hover:underline"
           >
-            burhansidiq.backend@gmail.com{" "}
+            saqibahad22@gmail.com{" "}
           </a>
         </p>
       </div>
